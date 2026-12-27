@@ -81,7 +81,7 @@ Thiết lập `Screen2.AlignHorizontal = Center`, `Screen2.Title = "Thông tin t
 | `Label` | `lblHeaderTG` | `Text`: `"THÔNG TIN TÁC GIẢ"`, `FontBold = true`, `FontSize = 20` |
 | `Label` | `lblHoTen` | `Text`: `"Họ và tên: [Điền họ tên sinh viên]"` |
 | `Label` | `lblMSSV` | `Text`: `"MSSV: [Điền MSSV, VD: K235480106095]"` |
-| `Label` | `lblLop` | `Text`: `"Lớp: [Điền tên lớp]"` |
+| `Label` | `lblLop` | `Text`: `"Lớp: K59KTP.K01"` |
 | `Button` | `btnQuayLai` | `Text`: `"Quay lại trang chủ"`, `Width = Fill parent` |
 
 #### B. Khối lệnh (Blocks)
