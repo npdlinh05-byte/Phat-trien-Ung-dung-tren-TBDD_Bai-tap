@@ -74,7 +74,7 @@ Phat-trien-Ung-dung-tren-TBDD_Bai-tap/
 - [x] Hoàn thiện tài liệu Câu 1, Câu 2, Câu 3, Câu 4 trong thư mục `docs/`
 - [x] Có file workflow n8n mẫu `app/n8n-gcn-webhook-sample.json` (không chứa mật khẩu thật)
 - [x] Có `.gitignore` và `README.md` mạch lạc
-- [ ] Xuất và đưa file mã nguồn `.aia` từ MIT App Inventor vào thư mục `app/` *(Tự bổ sung sau khi thao tác trên web)*
-- [ ] Xuất và đưa file cài đặt `.apk` vào thư mục `build/` *(Tự bổ sung sau khi build)*
-- [ ] Chụp ảnh/quay video chạy thử trên giả lập & điện thoại thật lưu vào `screenshots/` và cập nhật link ảnh trong `docs/04-cai-dat-chay-thu-danh-gia.md`
-- [x] Điền thông tin cá nhân (Nguyễn Phạm Đan Linh - K235480106095 - K59KTP.K01) vào tài liệu `Screen2` (nhớ nhập tương tự khi tạo `Screen2` trên MIT App Inventor)
+- [x] Xuất và đưa file mã nguồn `.aia` từ MIT App Inventor vào `app/DangKyGCN_TNUTV1.aia`
+- [x] Xuất và đưa file cài đặt `.apk` vào `build/DangKyGCN_TNUTV1.apk`
+- [x] Lưu ảnh chụp Designer & Blocks cả 3 màn hình vào `screenshots/` (bổ sung thêm ảnh chạy trên giả lập/điện thoại thật nếu cần)
+- [x] Điền thông tin cá nhân (Nguyễn Phạm Đan Linh - K235480106095 - K59KTP.K01) vào `Screen2` trong app và tài liệu

@@ -59,10 +59,11 @@ Tương tác trực tiếp trên ứng dụng vừa cài và kiểm tra từng b
 | 4 | Để trống ô nhập liệu và bấm **"Gửi đăng ký (n8n)"** | Hiện thông báo `Notifier` nhắc nhập đủ thông tin, không gửi request rỗng | [ ] Đạt |
 | 5 | Nhập đầy đủ thông tin hợp lệ và bấm **"Gửi đăng ký (n8n)"** | Gọi thành công Webhook n8n (hoặc chế độ mô phỏng), `lblKetQua` hiển thị trạng thái thành công và mã phiếu `GCN-TNUT-xxxx` | [ ] Đạt |
 
-### Chỗ chèn ảnh minh chứng (3 màn hình & kết quả Output)
-- Ảnh `Screen1`: `screenshots/05-screen1-home.png` *(Cần bổ sung)*
-- Ảnh `Screen2`: `screenshots/06-screen2-author.png` *(Cần bổ sung)*
-- Ảnh `Screen3` & Output từ n8n: `screenshots/07-screen3-gcn-output.png` *(Cần bổ sung)*
+### Chỗ chèn ảnh minh chứng (3 màn hình trên MIT App Inventor & chạy thử)
+- `Screen1` (Designer & Blocks): [02-screen1-designer.jpg](../screenshots/02-screen1-designer.jpg) | [01-screen1-blocks.jpg](../screenshots/01-screen1-blocks.jpg)
+- `Screen2` (Designer & Blocks): [04-screen2-designer.jpg](../screenshots/04-screen2-designer.jpg) | [03-screen2-blocks.jpg](../screenshots/03-screen2-blocks.jpg)
+- `Screen3` (Designer & Blocks): [06-screen3-designer.jpg](../screenshots/06-screen3-designer.jpg) | [05-screen3-blocks.jpg](../screenshots/05-screen3-blocks.jpg)
+- Ảnh chạy thực tế trên điện thoại / giả lập: *(Cài file `build/DangKyGCN_TNUTV1.apk` và chụp thêm nếu giảng viên yêu cầu)*
 
 ---
 
