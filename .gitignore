@@ -1,0 +1,25 @@
+# Windows / macOS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary / Logs
+*.tmp
+*.log
+*.bak
+
+# Local secrets / env (khong bao gio commit mat khau hay key that)
+.env
+.env.local
+*.key
+*.keystore
+*.jks
+
+# Note: Thu muc app/ (.aia), build/ (.apk), screenshots/ (.png/.jpg/.mp4)
+# duoc giu lai de nop bai tap theo yeu cau mon hoc.

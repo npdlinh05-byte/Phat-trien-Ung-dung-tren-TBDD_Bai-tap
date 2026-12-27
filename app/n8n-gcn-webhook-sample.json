@@ -1,0 +1,68 @@
+{
+  "name": "Dang Ky GCN TNUT - Sample Webhook",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "dang-ky-gcn",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-gcn-1",
+      "name": "Webhook Nhan Yeu Cau",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body || $input.first().json;\nconst mssv = (body.mssv || '').trim();\nconst hoTen = (body.ho_ten || '').trim();\nconst loaiGcn = (body.loai_gcn || 'GCN Sinh vien').trim();\nconst email = (body.email || '').trim();\n\nif (!mssv || !hoTen) {\n  return [{\n    json: {\n      status: 'Loi du lieu',\n      ma_phieu: 'N/A',\n      thong_bao: 'Thieu MSSV hoac Ho ten'\n    }\n  }];\n}\n\nconst randomCode = Math.floor(1000 + Math.random() * 9000);\nreturn [{\n  json: {\n    status: 'Dang ky thanh cong (Mo phong portal.tnut)',\n    ma_phieu: `GCN-TNUT-${randomCode}`,\n    sinh_vien: `${hoTen} (${mssv})`,\n    loai_gcn: loaiGcn,\n    email: email,\n    thoi_gian: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "code-gcn-2",
+      "name": "Xu Ly & Sinh Ma Phieu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "id": "respond-gcn-3",
+      "name": "Tra Ket Qua Ve App",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [720, 300]
+    }
+  ],
+  "connections": {
+    "Webhook Nhan Yeu Cau": {
+      "main": [
+        [
+          {
+            "node": "Xu Ly & Sinh Ma Phieu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Xu Ly & Sinh Ma Phieu": {
+      "main": [
+        [
+          {
+            "node": "Tra Ket Qua Ve App",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
