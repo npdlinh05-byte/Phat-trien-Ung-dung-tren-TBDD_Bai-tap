@@ -9,10 +9,10 @@ Tài liệu này hướng dẫn đầy đủ quy trình đưa file `.apk` vào c
 ### Cách thực hiện (khuyên dùng LDPlayer / BlueStacks / NoxPlayer hoặc Android Studio Emulator)
 1. Mở phần mềm giả lập Android trên máy tính và chờ màn hình chính Android khởi động xong.
 2. **Cài đặt file `.apk`:**
-   - **Cách nhanh nhất:** Kéo thả trực tiếp file `build/DangKyGCN_TNUT_v1.0.apk` từ Windows Explorer vào cửa sổ giả lập.
+   - **Cách nhanh nhất:** Kéo thả trực tiếp file `build/DangKyGCN_TNUTV1.apk` từ Windows Explorer vào cửa sổ giả lập.
    - **Cách dùng ADB (cho Android Studio Emulator):**
      ```powershell
-     adb install .\build\DangKyGCN_TNUT_v1.0.apk
+     adb install .\build\DangKyGCN_TNUTV1.apk
      ```
 3. Tìm biểu tượng app **Đăng ký GCN - TNUT** trên màn hình chính của giả lập và bấm mở.
 
