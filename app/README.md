@@ -1,4 +1,5 @@
-# Thu muc chua ma nguon du an MIT App Inventor (.aia) va workflow n8n mau (.json).
-# Sau khi thiet ke xong tren https://ai2.appinventor.mit.edu/:
-# Chon Projects -> Export selected project (.aia) to my computer
-# va luu file .aia vao thu muc nay.
+# Mã nguồn MIT App Inventor & Workflow n8n
+
+Thư mục này chứa:
+- [DangKyGCN_TNUTV1.aia](DangKyGCN_TNUTV1.aia): File mã nguồn dự án MIT App Inventor (import lại tại [ai2.appinventor.mit.edu](https://ai2.appinventor.mit.edu/) qua `Projects -> Import project (.aia) from my computer`).
+- [n8n-gcn-webhook-sample.json](n8n-gcn-webhook-sample.json): Workflow n8n mẫu 3 node (`Webhook` → `Code` → `Respond to Webhook`).

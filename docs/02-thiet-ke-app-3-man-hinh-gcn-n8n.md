@@ -8,19 +8,17 @@
   - Luồng n8n chỉ làm nhiệm vụ tiếp nhận dữ liệu JSON từ app, kiểm tra hợp lệ cơ bản, sinh mã phiếu đăng ký mô phỏng (hoặc chuyển tiếp sang bước xử lý nội bộ), rồi trả kết quả về app.
   - **Tuyệt đối không lưu mật khẩu thật của `portal.tnut`** trong app (`.aia`/`.apk`) hay trong file workflow n8n.
 
-```text
-┌──────────────────────┐       ┌──────────────────────┐
-│       Screen1        │──────▶│       Screen2        │
-│  Giới thiệu bài toán │       │  Thông tin tác giả   │
-│  [Đăng ký GCN]       │       │  (Họ tên, MSSV, Lớp) │
-│  [Thông tin tác giả] │       └──────────────────────┘
-└──────────┬───────────┘
-           │
-           ▼
-┌──────────────────────┐   HTTP POST (JSON)   ┌──────────────────────┐
-│       Screen3        │─────────────────────▶│     n8n Webhook      │
-│  Form nhập + Output  │◀─────────────────────│  Kiểm tra & sinh mã  │
-└──────────────────────┘   JSON Response      └──────────────────────┘
+```mermaid
+flowchart LR
+    S1["Screen1: Trang chủ<br/>Giới thiệu bài toán<br/>[Vào đăng ký GCN] / [Thông tin tác giả]"]
+    S2["Screen2: Thông tin tác giả<br/>Nguyễn Phạm Đan Linh<br/>K235480106095 - K59KTP.K01"]
+    S3["Screen3: Phiếu đăng ký GCN<br/>Form nhập liệu + Output"]
+    N8N["n8n Webhook<br/>Kiểm tra & sinh mã phiếu"]
+
+    S1 -->|"Bấm Thông tin tác giả"| S2
+    S1 -->|"Bấm Vào đăng ký GCN"| S3
+    S3 -->|"HTTP POST (JSON)"| N8N
+    N8N -->|"JSON Response"| S3
 ```
 
 ---

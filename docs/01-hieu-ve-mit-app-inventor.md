@@ -51,10 +51,10 @@ Ví dụ một tác vụ rất cơ bản: **Bấm nút `btnGui`, đổi chữ hi
 
 Khi bắt tay vào làm bất kỳ ứng dụng nào trên MIT App Inventor, hãy đi đúng theo luồng tư duy **từ trên xuống dưới (top-down)** như sau:
 
-```text
-1. Tạo tài khoản  ──▶  2. Tạo App (Project mới)  ──▶  3. Bắt đầu từ Screen1
-                                                               │
-6. Code Blocks (Top-Down) ◀──  5. Sắp xếp Giao diện  ◀──  4. Chọn Components
+```mermaid
+flowchart LR
+    B1["1. Tạo tài khoản"] --> B2["2. Tạo App (Project mới)"] --> B3["3. Bắt đầu từ Screen1"]
+    B3 --> B4["4. Chọn Components"] --> B5["5. Sắp xếp Giao diện"] --> B6["6. Code Blocks (Top-Down)"]
 ```
 
 1. **Tạo tài khoản:** Đăng nhập vào [ai2.appinventor.mit.edu](https://ai2.appinventor.mit.edu/) bằng tài khoản Google (Gmail).
