@@ -1,5 +1,6 @@
 # Bài tập về nhà: Phát triển ứng dụng trên thiết bị di động (MIT App Inventor + n8n)
 
+> **Sinh viên thực hiện:** Nguyễn Phạm Đan Linh — **MSSV:** `K235480106095` — **Lớp:** `K59KTP.K01`
 > **Đề tài:** Tìm hiểu MIT App Inventor & xây dựng ứng dụng Android 3 màn hình hỗ trợ **Đăng ký Giấy chứng nhận (GCN) tại `portal.tnut`** kết hợp xử lý Webhook đơn giản qua **n8n**.
 > **Repository:** [npdlinh05-byte/Phat-trien-Ung-dung-tren-TBDD_Bai-tap](https://github.com/npdlinh05-byte/Phat-trien-Ung-dung-tren-TBDD_Bai-tap)
 
@@ -76,4 +77,4 @@ Phat-trien-Ung-dung-tren-TBDD_Bai-tap/
 - [ ] Xuất và đưa file mã nguồn `.aia` từ MIT App Inventor vào thư mục `app/` *(Tự bổ sung sau khi thao tác trên web)*
 - [ ] Xuất và đưa file cài đặt `.apk` vào thư mục `build/` *(Tự bổ sung sau khi build)*
 - [ ] Chụp ảnh/quay video chạy thử trên giả lập & điện thoại thật lưu vào `screenshots/` và cập nhật link ảnh trong `docs/04-cai-dat-chay-thu-danh-gia.md`
-- [ ] Điền thông tin cá nhân (Họ tên, MSSV, Lớp) vào `Screen2` trong app
+- [x] Điền thông tin cá nhân (Nguyễn Phạm Đan Linh - K235480106095 - K59KTP.K01) vào tài liệu `Screen2` (nhớ nhập tương tự khi tạo `Screen2` trên MIT App Inventor)

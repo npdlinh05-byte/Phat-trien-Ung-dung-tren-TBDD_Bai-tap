@@ -79,8 +79,8 @@ Thiết lập `Screen2.AlignHorizontal = Center`, `Screen2.Title = "Thông tin t
 | Component | Tên (Rename) | Thuộc tính chính |
 | :--- | :--- | :--- |
 | `Label` | `lblHeaderTG` | `Text`: `"THÔNG TIN TÁC GIẢ"`, `FontBold = true`, `FontSize = 20` |
-| `Label` | `lblHoTen` | `Text`: `"Họ và tên: [Điền họ tên sinh viên]"` |
-| `Label` | `lblMSSV` | `Text`: `"MSSV: [Điền MSSV, VD: K235480106095]"` |
+| `Label` | `lblHoTen` | `Text`: `"Họ và tên: Nguyễn Phạm Đan Linh"` |
+| `Label` | `lblMSSV` | `Text`: `"MSSV: K235480106095"` |
 | `Label` | `lblLop` | `Text`: `"Lớp: K59KTP.K01"` |
 | `Button` | `btnQuayLai` | `Text`: `"Quay lại trang chủ"`, `Width = Fill parent` |
 
