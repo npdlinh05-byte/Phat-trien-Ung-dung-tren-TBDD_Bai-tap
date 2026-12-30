@@ -62,10 +62,10 @@ Phat-trien-Ung-dung-tren-TBDD_Bai-tap/
 2. **Tạo app trên MIT App Inventor:**
    - Truy cập [ai2.appinventor.mit.edu](https://ai2.appinventor.mit.edu/) -> Tạo project mới.
    - Làm theo hướng dẫn từng màn hình và từng khối lệnh trong [docs/02-thiet-ke-app-3-man-hinh-gcn-n8n.md](docs/02-thiet-ke-app-3-man-hinh-gcn-n8n.md).
-3. **Xuất file & chạy thử:**
-   - Xuất mã nguồn: `Projects -> Export selected project (.aia) to my computer` -> lưu vào `app/`.
-   - Xuất file cài đặt: `Build -> Android App (.apk)` -> lưu vào `build/`.
-   - Cài file `.apk` lên giả lập và điện thoại thật, test đủ 3 màn hình, chụp ảnh lưu vào `screenshots/`.
+3. **Xuất file, tải `.aia` & chạy thử:**
+   - **Tải lại mã nguồn `.aia` từ GitHub:** Bấm vào [app/DangKyGCN_TNUTV1.aia](app/DangKyGCN_TNUTV1.aia) -> chọn **Download raw file** *(lưu ý: `.aia` là file nén nhị phân nên GitHub không preview trực tiếp trên web)*. Sau đó vào [ai2.appinventor.mit.edu](https://ai2.appinventor.mit.edu/) chọn `Projects -> Import project (.aia) from my computer...`. Xem chi tiết tại [app/README.md](app/README.md).
+   - **Xuất file mới từ MIT App Inventor:** `Projects -> Export selected project (.aia) to my computer` -> lưu vào `app/`; `Build -> Android App (.apk)` -> lưu vào `build/`.
+   - **Kiểm thử & chụp ảnh:** Xem hướng dẫn chi tiết tại [docs/testing/README.md](docs/testing/README.md) và [docs/04-cai-dat-chay-thu-danh-gia.md](docs/04-cai-dat-chay-thu-danh-gia.md).
 
 ---
 
