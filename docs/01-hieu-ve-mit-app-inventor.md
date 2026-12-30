@@ -53,9 +53,30 @@ Khi bắt tay vào làm bất kỳ ứng dụng nào trên MIT App Inventor, hã
 
 ```mermaid
 flowchart LR
-    B1["1. Tạo tài khoản"] --> B2["2. Tạo App (Project mới)"] --> B3["3. Bắt đầu từ Screen1"]
-    B3 --> B4["4. Chọn Components"] --> B5["5. Sắp xếp Giao diện"] --> B6["6. Code Blocks (Top-Down)"]
+    S1["1. Tạo tài khoản"]
+    S2["2. Tạo App - Project mới"]
+    S3["3. Bắt đầu từ Screen1"]
+    S4["4. Chọn Components"]
+    S5["5. Sắp xếp Giao diện"]
+    S6["6. Code Blocks - Top-Down"]
+
+    S1 --> S2
+    S2 --> S3
+    S3 --> S4
+    S4 --> S5
+    S5 --> S6
 ```
+
+> **Bảng tóm tắt nhanh (Fallback nếu trình xem không hiển thị sơ đồ Mermaid):**
+>
+> | Bước | Giai đoạn | Việc cần làm chính |
+> | :--- | :--- | :--- |
+> | 1 | **Tạo tài khoản** | Đăng nhập [ai2.appinventor.mit.edu](https://ai2.appinventor.mit.edu/) bằng Gmail |
+> | 2 | **Tạo App** | Bấm `+ New project`, đặt tên ngắn gọn không dấu |
+> | 3 | **Screen1** | Thiết lập màn hình mở đầu, thêm `Screen2`, `Screen3` |
+> | 4 | **Components** | Kéo `Label`, `Button`, `TextBox`, `Spinner`, `Web`, `Notifier` |
+> | 5 | **Giao diện** | Căn giữa, chỉnh cỡ chữ, `Width = Fill parent` |
+> | 6 | **Code Blocks** | Lắp khối lệnh từ tổng thể đến chi tiết (Top-Down) |
 
 1. **Tạo tài khoản:** Đăng nhập vào [ai2.appinventor.mit.edu](https://ai2.appinventor.mit.edu/) bằng tài khoản Google (Gmail).
 2. **Tạo app (Start new project):** Đặt tên dự án ngắn gọn, không dấu, không khoảng trắng (ví dụ: `DangKyGCN_TNUT`).
