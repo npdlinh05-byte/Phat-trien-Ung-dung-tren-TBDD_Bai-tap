@@ -32,47 +32,49 @@ screenshots/
 ## 2. Checklist chụp ảnh từng bước
 
 ### A. Laptop — Android Studio Emulator (Pixel 6)
-- [ ] **Bước 1:** Mở **Android Studio -> Device Manager -> Pixel 6**, kéo-thả file `build/DangKyGCN_TNUTV1.apk` bản mới vào màn hình máy ảo.
-  - Vuốt lên mở khay ứng dụng (App Drawer) thấy icon **`DangKyGC...`** -> bấm nút **📷 (Take Screenshot)** trên thanh công cụ bên phải máy ảo -> lưu thành `screenshots/testing/android-studio/01-apk-installed-icon.png`.
-- [ ] **Bước 2:** Mở app, chụp `Screen1` -> lưu thành `screenshots/testing/android-studio/02-emulator-screen1.png`.
-- [ ] **Bước 3:** Bấm **Thong tin tac gia**, chụp `Screen2` -> lưu thành `screenshots/testing/android-studio/03-emulator-screen2.png`.
-- [ ] **Bước 4:** Bấm **Quay lai** -> **Vao dang ky GCN**, nhập `K235480106095`, `Nguyen Pham Dan Linh`, chọn loại GCN, nhập `npdlinh05@gmail.com` -> bấm **Gui dang ky (n8n)** -> ẩn bàn phím -> chụp kết quả `Dang ky thanh cong!` -> lưu thành `screenshots/testing/android-studio/04-emulator-screen3-result.png`.
+- [ ] **Bước 1:** Mở khay ứng dụng (App Drawer) thấy icon **`DangKyGC...`** -> lưu thành `screenshots/testing/android-studio/01-apk-installed-icon.png` *(tuỳ chọn bổ sung)*.
+- [x] **Bước 2:** Mở app, chụp `Screen1` -> `screenshots/testing/android-studio/02-emulator-screen1.png`
+- [x] **Bước 3:** Bấm **Thong tin tac gia**, chụp `Screen2` -> `screenshots/testing/android-studio/03-emulator-screen2.png`
+- [x] **Bước 4:** Mở `Screen3` (`03b-emulator-screen3-form.png`), nhập thông tin & bấm **Gui dang ky (n8n)** -> nhận kết quả `Dang ky thanh cong! Ma phieu: GCN-TNUT-3625` -> `screenshots/testing/android-studio/04-emulator-screen3-result.jpg`
 
-### B. Điện thoại thật & MIT App Inventor (Bản nối n8n mới nhất)
-- [ ] **Bước 1:** Trên web [ai2a.appinventor.mit.edu](https://ai2a.appinventor.mit.edu/), mở `Screen3` tab **Designer** (thấy `Web1` ở mục Non-visible components) -> chụp lưu thành `screenshots/testing/mit-app-inventor/01-screen3-designer-web1.png`.
-- [ ] **Bước 2:** Chuyển sang `Screen3` tab **Blocks** (thấy rõ `Web1.BuildRequestData` + `when Web1.GotText` + `0` lỗi) -> chụp lưu thành `screenshots/testing/mit-app-inventor/02-screen3-blocks-buildrequestdata.png`.
-- [ ] **Bước 3:** Kết nối điện thoại qua **MIT AI2 Companion** (hoặc cài `.apk` bản mới), chụp lần lượt 3 màn hình đang chạy:
-  - `screenshots/testing/mit-app-inventor/03-phone-screen1.png`
-  - `screenshots/testing/mit-app-inventor/04-phone-screen2.png`
-  - `screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.png` *(ẩn bàn phím để thấy trọn dòng `Dang ky thanh cong!` và `Ma phieu: GCN-TNUT-xxxx`)*.
+### B. Điện thoại thật (Samsung S23 Ultra) & MIT App Inventor (Bản nối n8n mới nhất)
+- [x] **Bước 1:** Mở `Screen3` tab **Designer** (có `Web1`) -> `screenshots/testing/mit-app-inventor/01-screen3-designer-web1.jpg`
+- [x] **Bước 2:** Mở `Screen3` tab **Blocks** (`Web1.BuildRequestData` + `Web1.GotText`, `0` lỗi) -> `screenshots/testing/mit-app-inventor/02-screen3-blocks-buildrequestdata.jpg`
+- [ ] **Bước 3:** Chạy trên điện thoại **Samsung S23 Ultra**, chụp lần lượt 3 màn hình đang chạy:
+  - `screenshots/testing/mit-app-inventor/03-phone-screen1.jpg`
+  - `screenshots/testing/mit-app-inventor/04-phone-screen2.jpg`
+  - `screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.jpg` *(ẩn bàn phím để thấy trọn dòng `Dang ky thanh cong!` và `Ma phieu: GCN-TNUT-xxxx`)*.
 
 ### C. n8n Cloud (Workflow & Trang Admin theo dõi)
-- [ ] **Bước 1:** Mở `dan-linh25.app.n8n.cloud` -> tab **Editor** -> mở node **`Tra Ket Qua Ve App`** (đang chọn `Respond With: Text`) -> chụp lưu thành `screenshots/testing/n8n/01-workflow-respond-text.png`.
-- [ ] **Bước 2:** Chuyển sang tab **Executions** -> chụp danh sách các lượt đăng ký thành công (`Succeeded`) -> lưu thành `screenshots/testing/n8n/02-executions-list.png`.
-- [ ] **Bước 3:** Bấm vào lượt chạy mới nhất -> bấm đúp node **`Xu Ly & Sinh Ma Phieu`** để hiện bảng dữ liệu `ma_phieu`, `sinh_vien`, `loai_gcn`, `email` -> chụp lưu thành `screenshots/testing/n8n/03-execution-detail-student.png`.
+- [x] **Bước 1:** Node **`Tra Ket Qua Ve App`** (`Respond With: Text`) -> `screenshots/testing/n8n/01-workflow-respond-text.jpg`
+- [x] **Bước 2:** Tab **Executions** danh sách các lượt chạy (`Succeeded`) -> `screenshots/testing/n8n/02-executions-list.jpg` & output Webhook (`02b-webhook-input.jpg`)
+- [x] **Bước 3:** Chi tiết node **`Xu Ly & Sinh Ma Phieu`** (`GCN-TNUT-3625`, `Nguyen Thi Huong B (K235480106099)`) -> `screenshots/testing/n8n/03-execution-detail-student.jpg`
 
 ---
 
-## 3. Khung chèn ảnh Markdown (bỏ comment `<!-- ... -->` sau khi copy ảnh)
+## 3. Ảnh minh chứng kiểm thử thực tế
 
-Sau khi copy ảnh đúng tên vào các thư mục trên, bạn chỉ cần bỏ dấu `<!--` và `-->` ở đoạn dưới đây (hoặc báo mình để mình mở comment giúp):
-
-```markdown
 ### 1. Kết quả trên Android Studio Emulator (Pixel 6)
-| Icon cài đặt APK | Screen1 | Screen2 | Screen3 (Kết quả n8n) |
+| Screen1 (Trang chủ) | Screen2 (Tác giả) | Screen3 (Form nhập) | Screen3 (Kết quả n8n) |
 | :---: | :---: | :---: | :---: |
-| ![Icon APK](../../screenshots/testing/android-studio/01-apk-installed-icon.png) | ![Screen1](../../screenshots/testing/android-studio/02-emulator-screen1.png) | ![Screen2](../../screenshots/testing/android-studio/03-emulator-screen2.png) | ![Screen3](../../screenshots/testing/android-studio/04-emulator-screen3-result.png) |
+| ![Screen1](../../screenshots/testing/android-studio/02-emulator-screen1.png) | ![Screen2](../../screenshots/testing/android-studio/03-emulator-screen2.png) | ![Screen3 Form](../../screenshots/testing/android-studio/03b-emulator-screen3-form.png) | ![Screen3 Result](../../screenshots/testing/android-studio/04-emulator-screen3-result.jpg) |
 
-### 2. MIT App Inventor (Bản nối n8n) & Điện thoại thật
-| Screen3 Designer (Web1) | Screen3 Blocks (BuildRequestData) | Điện thoại - Screen3 Kết quả |
-| :---: | :---: | :---: |
-| ![Designer](../../screenshots/testing/mit-app-inventor/01-screen3-designer-web1.png) | ![Blocks](../../screenshots/testing/mit-app-inventor/02-screen3-blocks-buildrequestdata.png) | ![Phone Result](../../screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.png) |
+### 2. MIT App Inventor (Bản nối n8n `Web1`)
+| Screen3 Designer (`Web1`) | Screen3 Blocks (`Web1.BuildRequestData`) |
+| :---: | :---: |
+| ![Designer](../../screenshots/testing/mit-app-inventor/01-screen3-designer-web1.jpg) | ![Blocks](../../screenshots/testing/mit-app-inventor/02-screen3-blocks-buildrequestdata.jpg) |
 
-### 3. n8n Cloud (Workflow & Admin Executions)
-| Node Respond Text | Danh sách Executions | Chi tiết sinh viên đăng ký |
+### 3. n8n Cloud (Workflow & Trang Admin `Executions`)
+| Node `Tra Ket Qua Ve App` (`Text`) | Danh sách `Executions` | Dữ liệu Webhook nhận vào | Chi tiết `Xu Ly & Sinh Ma Phieu` |
+| :---: | :---: | :---: | :---: |
+| ![Respond Text](../../screenshots/testing/n8n/01-workflow-respond-text.jpg) | ![Executions](../../screenshots/testing/n8n/02-executions-list.jpg) | ![Webhook Input](../../screenshots/testing/n8n/02b-webhook-input.jpg) | ![Detail](../../screenshots/testing/n8n/03-execution-detail-student.jpg) |
+
+### 4. Điện thoại thật Samsung S23 Ultra *(Chờ bổ sung)*
+<!-- Bỏ comment sau khi copy 3 ảnh từ Samsung S23 Ultra:
+| Screen1 | Screen2 | Screen3 (Kết quả n8n) |
 | :---: | :---: | :---: |
-| ![Respond Text](../../screenshots/testing/n8n/01-workflow-respond-text.png) | ![Executions](../../screenshots/testing/n8n/02-executions-list.png) | ![Detail](../../screenshots/testing/n8n/03-execution-detail-student.png) |
-```
+| ![Phone Screen1](../../screenshots/testing/mit-app-inventor/03-phone-screen1.jpg) | ![Phone Screen2](../../screenshots/testing/mit-app-inventor/04-phone-screen2.jpg) | ![Phone Result](../../screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.jpg) |
+-->
 
 ---
 
