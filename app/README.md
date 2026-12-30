@@ -4,7 +4,7 @@ Thư mục này chứa mã nguồn dự án và workflow backend của ứng d�
 
 | Thành phần | Mô tả | Kích thước / Trạng thái |
 | :--- | :--- | :--- |
-| [DangKyGCN_TNUTV1.aia](DangKyGCN_TNUTV1.aia) | File mã nguồn dự án MIT App Inventor (định dạng nén ZIP chuẩn `.aia`) | `5,500 bytes` — Lưu trực tiếp bằng Git (không dùng LFS pointer), toàn vẹn 7/7 file thành phần |
+| [DangKyGCN_TNUTV1.aia](DangKyGCN_TNUTV1.aia) | File mã nguồn dự án MIT App Inventor (định dạng nén ZIP chuẩn `.aia`) | `5,979 bytes` — Lưu trực tiếp bằng Git (không dùng LFS pointer), toàn vẹn 7/7 file thành phần |
 | [n8n-gcn-webhook-sample.json](n8n-gcn-webhook-sample.json) | Workflow n8n mẫu 3 node (`Webhook` → `Code` → `Respond to Webhook`) | JSON chuẩn, import trực tiếp vào n8n |
 
 > [!NOTE]
@@ -21,7 +21,7 @@ Thư mục này chứa mã nguồn dự án và workflow backend của ứng d�
 <summary>Cấu trúc bên trong file DangKyGCN_TNUTV1.aia (đã kiểm tra toàn vẹn)</summary>
 
 ```text
-DangKyGCN_TNUTV1.aia (ZIP archive - 5,500 bytes)
+DangKyGCN_TNUTV1.aia (ZIP archive - 5,979 bytes)
 ├── youngandroidproject/
 │   └── project.properties
 └── src/appinventor/ai_arianetownelind/DangKyGCN_TNUTV1/
