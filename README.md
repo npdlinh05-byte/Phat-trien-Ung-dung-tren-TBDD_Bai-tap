@@ -25,14 +25,18 @@ Phat-trien-Ung-dung-tren-TBDD_Bai-tap/
 │   ├── 01-hieu-ve-mit-app-inventor.md         # Câu 1: Hiểu công cụ kiểu thực chiến & quy trình Top-Down
 │   ├── 02-thiet-ke-app-3-man-hinh-gcn-n8n.md  # Câu 2: Thiết kế 3 màn hình, Blocks & luồng n8n
 │   ├── 03-xu-ly-file-apk.md                   # Câu 3: Xử lý đầu ra file APK (lưu trữ, test, phân phối, bảo mật)
-│   └── 04-cai-dat-chay-thu-danh-gia.md        # Câu 4: Cài giả lập, điện thoại thật, chạy thử & đánh giá
+│   ├── 04-cai-dat-chay-thu-danh-gia.md        # Câu 4: Cài giả lập, điện thoại thật, chạy thử & đánh giá
+│   └── testing/README.md                      # Khung & checklist chụp ảnh kiểm thử mới nhất
 ├── app/
-│   ├── README.md                              # Hướng dẫn lưu file mã nguồn .aia
+│   ├── README.md                              # Hướng dẫn tải/import .aia & workflow n8n
+│   ├── DangKyGCN_TNUTV1.aia                   # Mã nguồn MIT App Inventor
 │   └── n8n-gcn-webhook-sample.json            # Workflow mẫu import trực tiếp vào n8n
 ├── build/
-│   └── README.md                              # Hướng dẫn lưu file cài đặt .apk
+│   ├── README.md                              # Hướng dẫn lưu file cài đặt .apk
+│   └── DangKyGCN_TNUTV1.apk                   # File cài đặt Android
 └── screenshots/
-    └── README.md                              # Hướng dẫn lưu ảnh/video minh chứng
+    ├── README.md                              # Thư viện ảnh Designer & Blocks (Screen1-3)
+    └── testing/                               # Thư mục ảnh kiểm thử (android-studio, mit-app-inventor, n8n)
 ```
 
 ---
