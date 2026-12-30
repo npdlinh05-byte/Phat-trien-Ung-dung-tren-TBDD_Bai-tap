@@ -53,11 +53,11 @@ Tương tác trực tiếp trên ứng dụng vừa cài và kiểm tra từng b
 
 | STT | Kịch bản kiểm thử | Kết quả mong đợi | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| 1 | Mở app -> Quan sát `Screen1` | Hiển thị tiêu đề, mô tả bài toán đăng ký GCN tại `portal.tnut` qua n8n và đủ 2 nút bấm | [ ] Đạt |
-| 2 | Bấm nút **"Thông tin tác giả"** | Chuyển sang `Screen2`, hiển thị đúng Họ tên, MSSV, Lớp; bấm "Quay lại" về được `Screen1` | [ ] Đạt |
-| 3 | Bấm nút **"Vào đăng ký GCN"** | Chuyển sang `Screen3`, hiển thị form nhập MSSV, Họ tên, Loại GCN, Email | [ ] Đạt |
-| 4 | Để trống ô nhập liệu và bấm **"Gửi đăng ký (n8n)"** | Hiện thông báo `Notifier` nhắc nhập đủ thông tin, không gửi request rỗng | [ ] Đạt |
-| 5 | Nhập đầy đủ thông tin hợp lệ và bấm **"Gửi đăng ký (n8n)"** | Gọi thành công Webhook n8n (hoặc chế độ mô phỏng), `lblKetQua` hiển thị trạng thái thành công và mã phiếu `GCN-TNUT-xxxx` | [ ] Đạt |
+| 1 | Mở app -> Quan sát `Screen1` | Hiển thị tiêu đề, mô tả bài toán đăng ký GCN tại `portal.tnut` qua n8n và đủ 2 nút bấm | [x] Đạt |
+| 2 | Bấm nút **"Thông tin tác giả"** | Chuyển sang `Screen2`, hiển thị đúng Họ tên, MSSV, Lớp; bấm "Quay lại" về được `Screen1` | [x] Đạt |
+| 3 | Bấm nút **"Vào đăng ký GCN"** | Chuyển sang `Screen3`, hiển thị form nhập MSSV, Họ tên, Loại GCN, Email | [x] Đạt |
+| 4 | Để trống ô nhập liệu và bấm **"Gửi đăng ký (n8n)"** | Hiện thông báo `Notifier` nhắc nhập đủ thông tin, không gửi request rỗng | [x] Đạt |
+| 5 | Nhập đầy đủ thông tin hợp lệ và bấm **"Gửi đăng ký (n8n)"** | Gọi thành công Webhook n8n, `lblKetQua` hiển thị trạng thái thành công và mã phiếu `GCN-TNUT-xxxx` | [x] Đạt |
 
 ### Chỗ chèn ảnh minh chứng (3 màn hình trên MIT App Inventor & chạy thử)
 - `Screen1` (Designer & Blocks): [02-screen1-designer.jpg](../screenshots/02-screen1-designer.jpg) | [01-screen1-blocks.jpg](../screenshots/01-screen1-blocks.jpg)

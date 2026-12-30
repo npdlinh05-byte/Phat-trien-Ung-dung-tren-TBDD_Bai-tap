@@ -40,10 +40,10 @@ screenshots/
 ### B. Điện thoại thật (Samsung S23 Ultra) & MIT App Inventor (Bản nối n8n mới nhất)
 - [x] **Bước 1:** Mở `Screen3` tab **Designer** (có `Web1`) -> `screenshots/testing/mit-app-inventor/01-screen3-designer-web1.jpg`
 - [x] **Bước 2:** Mở `Screen3` tab **Blocks** (`Web1.BuildRequestData` + `Web1.GotText`, `0` lỗi) -> `screenshots/testing/mit-app-inventor/02-screen3-blocks-buildrequestdata.jpg`
-- [ ] **Bước 3:** Chạy trên điện thoại **Samsung S23 Ultra**, chụp lần lượt 3 màn hình đang chạy:
-  - `screenshots/testing/mit-app-inventor/03-phone-screen1.jpg`
-  - `screenshots/testing/mit-app-inventor/04-phone-screen2.jpg`
-  - `screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.jpg` *(ẩn bàn phím để thấy trọn dòng `Dang ky thanh cong!` và `Ma phieu: GCN-TNUT-xxxx`)*.
+- [x] **Bước 3:** Chạy trên điện thoại **Samsung S23 Ultra** (`SM-S918B`), chụp lần lượt 3 màn hình đang chạy:
+  - `screenshots/testing/mit-app-inventor/03-phone-screen1.png`
+  - `screenshots/testing/mit-app-inventor/04-phone-screen2.png`
+  - `screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.jpg` *(hiện rõ `Dang ky thanh cong!` và `Ma phieu: GCN-TNUT-8423`)*.
 
 ### C. n8n Cloud (Workflow & Trang Admin theo dõi)
 - [x] **Bước 1:** Node **`Tra Ket Qua Ve App`** (`Respond With: Text`) -> `screenshots/testing/n8n/01-workflow-respond-text.jpg`
@@ -69,12 +69,14 @@ screenshots/
 | :---: | :---: | :---: | :---: |
 | ![Respond Text](../../screenshots/testing/n8n/01-workflow-respond-text.jpg) | ![Executions](../../screenshots/testing/n8n/02-executions-list.jpg) | ![Webhook Input](../../screenshots/testing/n8n/02b-webhook-input.jpg) | ![Detail](../../screenshots/testing/n8n/03-execution-detail-student.jpg) |
 
-### 4. Điện thoại thật Samsung S23 Ultra *(Chờ bổ sung)*
-<!-- Bỏ comment sau khi copy 3 ảnh từ Samsung S23 Ultra:
-| Screen1 | Screen2 | Screen3 (Kết quả n8n) |
+### 4. Điện thoại thật Samsung S23 Ultra (`SM-S918B`) & đối chiếu trên n8n
+| Screen1 (Trang chủ) | Screen2 (Tác giả) | Screen3 (Kết quả n8n) |
 | :---: | :---: | :---: |
-| ![Phone Screen1](../../screenshots/testing/mit-app-inventor/03-phone-screen1.jpg) | ![Phone Screen2](../../screenshots/testing/mit-app-inventor/04-phone-screen2.jpg) | ![Phone Result](../../screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.jpg) |
--->
+| ![Phone Screen1](../../screenshots/testing/mit-app-inventor/03-phone-screen1.png) | ![Phone Screen2](../../screenshots/testing/mit-app-inventor/04-phone-screen2.png) | ![Phone Result](../../screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.jpg) |
+
+| n8n Webhook nhận từ S23 Ultra | Chi tiết `Xu Ly & Sinh Ma Phieu` | Node `Tra Ket Qua Ve App` |
+| :---: | :---: | :---: |
+| ![Phone Webhook](../../screenshots/testing/n8n/04-phone-webhook-input.jpg) | ![Phone Detail](../../screenshots/testing/n8n/05-phone-execution-detail.jpg) | ![Phone Respond](../../screenshots/testing/n8n/06-phone-respond-text.jpg) |
 
 ---
 
