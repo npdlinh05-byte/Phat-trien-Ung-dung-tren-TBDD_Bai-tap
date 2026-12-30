@@ -6,7 +6,7 @@ Thư mục này lưu toàn bộ ảnh chụp màn hình thiết kế (Designer) 
 | :--- | :--- | :--- |
 | **Screen1** (Trang chủ) | ![Screen1 Designer](02-screen1-designer.jpg) | ![Screen1 Blocks](01-screen1-blocks.jpg) |
 | **Screen2** (Tác giả) | ![Screen2 Designer](04-screen2-designer.jpg) | ![Screen2 Blocks](03-screen2-blocks.jpg) |
-| **Screen3** (Đăng ký GCN) | ![Screen3 Designer](06-screen3-designer.jpg) | ![Screen3 Blocks](05-screen3-blocks.jpg) |
+| **Screen3** (Đăng ký GCN - Bản nối n8n) | ![Screen3 Designer](testing/mit-app-inventor/01-screen3-designer-web1.jpg) | ![Screen3 Blocks](testing/mit-app-inventor/02-screen3-blocks-buildrequestdata.jpg) |
 
 ---
 

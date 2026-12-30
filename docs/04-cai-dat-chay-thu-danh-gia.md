@@ -23,10 +23,10 @@ Tài liệu này hướng dẫn đầy đủ quy trình đưa file `.apk` vào c
 | App mở lên bị trắng màn hình hoặc văng | Giả lập chạy Android quá cũ hoặc thiếu RAM | Nâng cấu hình giả lập lên Android 9+ và tối thiểu 2GB RAM |
 | Bấm "Gửi đăng ký (n8n)" báo lỗi mạng | Giả lập chưa có mạng hoặc URL Webhook n8n đang để `localhost` | Kiểm tra mạng giả lập; không dùng `localhost` trong app (dùng URL public/tunnel hoặc IP LAN) |
 
-### Chỗ chèn ảnh / video minh chứng (Giả lập)
-> *Sau khi chạy thật trên giả lập, chụp ảnh lưu vào thư mục `screenshots/` và cập nhật lại đường dẫn bên dưới:*
-- Ảnh cài đặt thành công trên giả lập: `screenshots/01-emulator-install.png` *(Cần bổ sung)*
-- Ảnh giao diện chạy trên giả lập: `screenshots/02-emulator-running.png` *(Cần bổ sung)*
+### Ảnh minh chứng (Giả lập Android Studio — Pixel 6)
+- Giao diện `Screen1` trên giả lập: [02-emulator-screen1.png](../screenshots/testing/android-studio/02-emulator-screen1.png)
+- Giao diện `Screen2` trên giả lập: [03-emulator-screen2.png](../screenshots/testing/android-studio/03-emulator-screen2.png)
+- Giao diện `Screen3` & kết quả nhận từ n8n: [04-emulator-screen3-result.jpg](../screenshots/testing/android-studio/04-emulator-screen3-result.jpg)
 
 ---
 
@@ -41,9 +41,10 @@ Tài liệu này hướng dẫn đầy đủ quy trình đưa file `.apk` vào c
 5. Nếu Google Play Protect hiện hộp thoại hỏi *"Play Protect không nhận ra nhà phát triển ứng dụng này"* -> chọn **Vẫn cài đặt (Install anyway)** (vì đây là app tự build học tập, chưa đưa lên CH Play).
 6. Bấm **Mở (Open)** để kiểm tra độ ổn định trên thiết bị thật.
 
-### Chỗ chèn ảnh minh chứng (Điện thoại thật)
-- Ảnh cấp quyền & cài đặt trên điện thoại: `screenshots/03-phone-install.png` *(Cần bổ sung)*
-- Ảnh chạy app trên điện thoại thật: `screenshots/04-phone-running.png` *(Cần bổ sung)*
+### Ảnh minh chứng (Điện thoại thật Samsung S23 Ultra)
+- `Screen1` trên điện thoại thật: [03-phone-screen1.png](../screenshots/testing/mit-app-inventor/03-phone-screen1.png)
+- `Screen2` trên điện thoại thật: [04-phone-screen2.png](../screenshots/testing/mit-app-inventor/04-phone-screen2.png)
+- `Screen3` kết quả gọi n8n thành công: [05-phone-screen3-n8n-success.jpg](../screenshots/testing/mit-app-inventor/05-phone-screen3-n8n-success.jpg)
 
 ---
 
@@ -59,11 +60,11 @@ Tương tác trực tiếp trên ứng dụng vừa cài và kiểm tra từng b
 | 4 | Để trống ô nhập liệu và bấm **"Gửi đăng ký (n8n)"** | Hiện thông báo `Notifier` nhắc nhập đủ thông tin, không gửi request rỗng | [x] Đạt |
 | 5 | Nhập đầy đủ thông tin hợp lệ và bấm **"Gửi đăng ký (n8n)"** | Gọi thành công Webhook n8n, `lblKetQua` hiển thị trạng thái thành công và mã phiếu `GCN-TNUT-xxxx` | [x] Đạt |
 
-### Chỗ chèn ảnh minh chứng (3 màn hình trên MIT App Inventor & chạy thử)
+### Ảnh minh chứng (3 màn hình trên MIT App Inventor & chạy thử)
 - `Screen1` (Designer & Blocks): [02-screen1-designer.jpg](../screenshots/02-screen1-designer.jpg) | [01-screen1-blocks.jpg](../screenshots/01-screen1-blocks.jpg)
 - `Screen2` (Designer & Blocks): [04-screen2-designer.jpg](../screenshots/04-screen2-designer.jpg) | [03-screen2-blocks.jpg](../screenshots/03-screen2-blocks.jpg)
-- `Screen3` (Designer & Blocks): [06-screen3-designer.jpg](../screenshots/06-screen3-designer.jpg) | [05-screen3-blocks.jpg](../screenshots/05-screen3-blocks.jpg)
-- Ảnh chạy thực tế trên điện thoại / giả lập & n8n: Xem checklist và khung chèn ảnh chi tiết tại [docs/testing/README.md](testing/README.md).
+- `Screen3` (Designer & Blocks bản nối n8n): [01-screen3-designer-web1.jpg](../screenshots/testing/mit-app-inventor/01-screen3-designer-web1.jpg) | [02-screen3-blocks-buildrequestdata.jpg](../screenshots/testing/mit-app-inventor/02-screen3-blocks-buildrequestdata.jpg)
+- Toàn bộ bộ ảnh chạy thực tế trên giả lập, điện thoại thật & n8n: [docs/testing/README.md](testing/README.md).
 
 ---
 
